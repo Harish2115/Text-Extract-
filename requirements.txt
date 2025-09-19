@@ -1,0 +1,6 @@
+pdfplumber>=0.7.0
+sentence-transformers>=2.2.2
+scikit-learn>=1.2.0
+numpy>=1.23.0
+tqdm>=4.60.0
+openai>=0.27.0   # optional, only if you want model-generated answers (set OPENAI_API_KEY)
